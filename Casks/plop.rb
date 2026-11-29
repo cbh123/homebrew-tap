@@ -1,6 +1,6 @@
 cask "plop" do
-  version "0.1.14"
-  sha256 "48de294ab315a9fc81bd88f4c04ef6bd0120f70f2f931ed87deee3ad00086ec7"
+  version "0.1.15"
+  sha256 "c49de0e80b495bbc1b9676b0cebfda6c9c9944746554059fd057859d6e57603c"
 
   url "https://apps.charlieholtz.com/plop/Plop-#{version}.dmg"
   name "Plop"
